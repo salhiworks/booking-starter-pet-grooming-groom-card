@@ -1783,3 +1783,53 @@
     animation: none;
   }
 }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .site-header__inner {
+    column-gap: 0.75rem;
+  }
+
+  .site-header__home,
+  .site-header .wordmark,
+  .site-header .wordmark__words {
+    flex-shrink: 1000;
+    min-width: min-content;
+  }
+
+  .site-header__home {
+    margin-block: 0.375rem;
+  }
+
+  .site-header .wordmark__text {
+    flex-shrink: 1000;
+    min-width: min-content;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .site-header__inner {
+    column-gap: 0.5rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .site-footer__name {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* The smallest phones: when the name does not fit beside the buttons, they move to a second row. */
+@media (max-width: 379.98px) {
+  .site-header__inner {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+
+  .site-header__actions {
+    margin-inline-start: auto;
+    margin-block: 0.375rem;
+  }
+}
