@@ -74,9 +74,8 @@
   letter-spacing: var(--tracking-eyebrow);
   text-transform: uppercase;
   color: var(--accent-glow);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.3;
+  text-wrap: balance;
 }
 
 .sheet__title {

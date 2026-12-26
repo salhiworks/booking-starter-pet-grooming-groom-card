@@ -18,7 +18,7 @@ Open and change only these files; don't explore the rest of the project:
 2. index.html and admin/index.html — the studio name, city and description in <title>,
    the meta description and the og tags.
 3. src/content/site.ts — rewrite every DEFAULT text for my studio: the name mark
-   (brand.wordmark — one short word) and the line under it, the line above the headline,
+   (brand.wordmark, up to 40 characters) and the line under it, the line above the headline,
    headline, introduction, the groom card's title, lines and note, the services intro, the
    dog-size ranges and the line under them, the four kind notes, the note about prices, the
    gallery intro and captions, the four steps of a groom, the studio text and facts, Good to
